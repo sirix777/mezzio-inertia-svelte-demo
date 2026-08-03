@@ -20,7 +20,7 @@ final class PingHandlerTest extends TestCase
     {
         $pingHandler = new PingHandler();
         $response    = $pingHandler->handle(
-            $this->createMock(ServerRequestInterface::class)
+            $this->createStub(ServerRequestInterface::class)
         );
 
         $json = json_decode((string) $response->getBody(), null, 512, JSON_THROW_ON_ERROR);

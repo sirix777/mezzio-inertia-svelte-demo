@@ -2,8 +2,6 @@
 
 declare(strict_types=1);
 
-use function Sirix\Config\env;
-
 return [
     'vite' => [
         'options' => [

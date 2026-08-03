@@ -13,6 +13,7 @@ $cacheConfig = [
 ];
 
 $aggregator = new ConfigAggregator([
+    \Laminas\ServiceManager\ConfigProvider::class,
     \Sirix\InertiaPsr15\ConfigProvider::class,
     \Sirix\TwigViteExtension\ConfigProvider::class,
     \Sirix\Config\ConfigProvider::class,

@@ -48,31 +48,68 @@
       ]
     }
   },
+  "repositories": [
+    {
+      "type": "package",
+      "package": {
+        "name": "mezzio/mezzio-twigrenderer",
+        "version": "dev-renovate/major-mezzio",
+        "source": {
+          "type": "git",
+          "url": "https://github.com/mezzio/mezzio-twigrenderer.git",
+          "reference": "14e0999430974cdd4c3d9b63b76cb43139e43a40"
+        },
+        "dist": {
+          "type": "zip",
+          "url": "https://api.github.com/repos/mezzio/mezzio-twigrenderer/zipball/14e0999430974cdd4c3d9b63b76cb43139e43a40",
+          "reference": "14e0999430974cdd4c3d9b63b76cb43139e43a40"
+        },
+        "require": {
+          "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+          "mezzio/mezzio-helpers": "^5.7",
+          "mezzio/mezzio-router": "^3.7 || ^4.0",
+          "mezzio/mezzio-template": "^2.2 || ^3.0",
+          "psr/container": "^1.0 || ^2.0",
+          "twig/twig": "^3.26.0"
+        },
+        "autoload": {
+          "psr-4": {
+            "Mezzio\\Twig\\": "src/"
+          }
+        },
+        "extra": {
+          "laminas": {
+            "config-provider": "Mezzio\\Twig\\ConfigProvider"
+          }
+        }
+      }
+    }
+  ],
   "require": {
-    "php": "~8.3.0 || ~8.4",
+    "php": "~8.3 || ~8.4 || ~8.5",
     "composer/package-versions-deprecated": "^1.11.99.5",
-    "laminas/laminas-component-installer": "^2.6 || ^3.5",
-    "laminas/laminas-config-aggregator": "^1.18",
-    "laminas/laminas-diactoros": "^3.5.0",
-    "laminas/laminas-servicemanager": "^3.22",
-    "laminas/laminas-stdlib": "^3.20",
-    "mezzio/mezzio": "^3.20.1",
-    "mezzio/mezzio-helpers": "^5.17",
-    "mezzio/mezzio-twigrenderer": "^2.15",
-    "sirix/inertia-psr15": "^1.1",
-    "sirix/mezzio-radixrouter": "^3.0",
-    "sirix/sirix-config": "^1.0",
-    "sirix/twig-vite-extension": "^1.0"
+    "laminas/laminas-component-installer": "^3.8",
+    "laminas/laminas-config-aggregator": "^1.20",
+    "laminas/laminas-diactoros": "^3.8",
+    "laminas/laminas-servicemanager": "^4.5",
+    "laminas/laminas-stdlib": "^3.21",
+    "mezzio/mezzio": "^3.28",
+    "mezzio/mezzio-helpers": "^5.20",
+    "mezzio/mezzio-router": "^4.1",
+    "mezzio/mezzio-twigrenderer": "dev-renovate/major-mezzio",
+    "sirix/inertia-psr15": "2.x-dev",
+    "sirix/mezzio-radixrouter": "^3.2",
+    "sirix/sirix-config": "^3.0",
+    "sirix/twig-vite-extension": "^1.0.1"
   },
   "require-dev": {
-    "laminas/laminas-coding-standard": "~2.5.0",
-    "laminas/laminas-development-mode": "^3.13.0",
-    "mezzio/mezzio-tooling": "^2.10.1",
-    "phpunit/phpunit": "^10.5.45",
-    "psalm/plugin-phpunit": "^0.19.2",
+    "laminas/laminas-coding-standard": "^3.1",
+    "laminas/laminas-development-mode": "^3.15",
+    "phpunit/phpunit": "^12.5",
+    "psalm/plugin-phpunit": "^0.19",
     "roave/security-advisories": "dev-master",
-    "vimeo/psalm": "^6.8.8",
-    "filp/whoops": "^2.15.4"
+    "vimeo/psalm": "^6.16",
+    "filp/whoops": "^2.18"
   },
   "conflict": {
     "amphp/dns": "<2.4.0",

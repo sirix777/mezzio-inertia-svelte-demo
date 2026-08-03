@@ -1,3 +1,4 @@
+/.idea/
 /.phpcs-cache
 /.psalm-cache
 /.phpunit.cache
@@ -6,3 +7,4 @@
 /phpunit.xml
 /vendor/
 /node_modules/
+/public/build/

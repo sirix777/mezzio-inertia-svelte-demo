@@ -9,7 +9,8 @@ namespace App;
  *
  * @see https://docs.laminas.dev/laminas-component-installer/
  */
-class ConfigProvider
+/** @psalm-suppress UnusedClass Framework configuration provider, discovered from config/config.php. */
+final class ConfigProvider
 {
     /**
      * Returns the configuration array
