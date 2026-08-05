@@ -34,7 +34,7 @@ Notes
 - During development, the Twig layout uses Vite dev server on http://localhost:5173 (configured in vite.config.js); make sure npm run dev is running.
 - For production, run npm run build once; Twig will read the Vite manifest from public/build/.
 - Uses stable `sirix/inertia-psr15 ^2.0` (PSR-15 Inertia adapter).
-- The Twig renderer tracks its `renovate/major-mezzio` branch at a fixed commit until a stable release with Mezzio Router 4 support is available.
+- Uses stable `mezzio/mezzio-twigrenderer ^2.19`; because it requires `mezzio/mezzio-router ^3.7`, the demo currently locks `mezzio-router ^3.20` (stable Twig renderer does not yet support Router 4).
 
 ## What’s inside
 

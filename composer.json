@@ -48,43 +48,6 @@
       ]
     }
   },
-  "repositories": [
-    {
-      "type": "package",
-      "package": {
-        "name": "mezzio/mezzio-twigrenderer",
-        "version": "dev-renovate/major-mezzio",
-        "source": {
-          "type": "git",
-          "url": "https://github.com/mezzio/mezzio-twigrenderer.git",
-          "reference": "14e0999430974cdd4c3d9b63b76cb43139e43a40"
-        },
-        "dist": {
-          "type": "zip",
-          "url": "https://api.github.com/repos/mezzio/mezzio-twigrenderer/zipball/14e0999430974cdd4c3d9b63b76cb43139e43a40",
-          "reference": "14e0999430974cdd4c3d9b63b76cb43139e43a40"
-        },
-        "require": {
-          "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
-          "mezzio/mezzio-helpers": "^5.7",
-          "mezzio/mezzio-router": "^3.7 || ^4.0",
-          "mezzio/mezzio-template": "^2.2 || ^3.0",
-          "psr/container": "^1.0 || ^2.0",
-          "twig/twig": "^3.26.0"
-        },
-        "autoload": {
-          "psr-4": {
-            "Mezzio\\Twig\\": "src/"
-          }
-        },
-        "extra": {
-          "laminas": {
-            "config-provider": "Mezzio\\Twig\\ConfigProvider"
-          }
-        }
-      }
-    }
-  ],
   "require": {
     "php": "~8.3 || ~8.4 || ~8.5",
     "composer/package-versions-deprecated": "^1.11.99.5",
@@ -95,10 +58,10 @@
     "laminas/laminas-stdlib": "^3.21",
     "mezzio/mezzio": "^3.28",
     "mezzio/mezzio-helpers": "^5.20",
-    "mezzio/mezzio-router": "^4.1",
-    "mezzio/mezzio-twigrenderer": "dev-renovate/major-mezzio",
+    "mezzio/mezzio-router": "^3.20 || ^4.1",
+    "mezzio/mezzio-twigrenderer": "^2.19",
     "sirix/inertia-psr15": "^2.0",
-    "sirix/mezzio-radixrouter": "^3.2",
+    "sirix/mezzio-radixrouter": "^3.2.2",
     "sirix/sirix-config": "^3.0",
     "sirix/twig-vite-extension": "^1.0.1"
   },
