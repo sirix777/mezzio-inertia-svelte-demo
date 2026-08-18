@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4ed1936d942784941ac40a31ca6816ec",
+    "content-hash": "b2a42745a6345345159ecbf9ea63a5cd",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -1576,16 +1576,16 @@
         },
         {
             "name": "sirix/container-resolver",
-            "version": "0.1.2",
+            "version": "1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sirix777/container-resolver.git",
-                "reference": "53115aa4eba20090385f7cf496061e4e01bfeb8a"
+                "reference": "eaea0504ad8bbc96752737107e3d1867e0428fc8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sirix777/container-resolver/zipball/53115aa4eba20090385f7cf496061e4e01bfeb8a",
-                "reference": "53115aa4eba20090385f7cf496061e4e01bfeb8a",
+                "url": "https://api.github.com/repos/sirix777/container-resolver/zipball/eaea0504ad8bbc96752737107e3d1867e0428fc8",
+                "reference": "eaea0504ad8bbc96752737107e3d1867e0428fc8",
                 "shasum": ""
             },
             "require": {
@@ -1630,7 +1630,7 @@
             ],
             "support": {
                 "issues": "https://github.com/sirix777/container-resolver/issues",
-                "source": "https://github.com/sirix777/container-resolver/tree/0.1.2"
+                "source": "https://github.com/sirix777/container-resolver/tree/1.0.0"
             },
             "funding": [
                 {
@@ -1642,27 +1642,29 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-29T14:14:45+00:00"
+            "time": "2026-08-13T08:22:41+00:00"
         },
         {
             "name": "sirix/inertia-psr15",
-            "version": "2.0.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sirix777/inertia-psr15.git",
-                "reference": "12798fecc1e78235fdb727e972325b64ac855c98"
+                "reference": "7e05468e7332031282e79c8a41181d39fa0ebf5a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sirix777/inertia-psr15/zipball/12798fecc1e78235fdb727e972325b64ac855c98",
-                "reference": "12798fecc1e78235fdb727e972325b64ac855c98",
+                "url": "https://api.github.com/repos/sirix777/inertia-psr15/zipball/7e05468e7332031282e79c8a41181d39fa0ebf5a",
+                "reference": "7e05468e7332031282e79c8a41181d39fa0ebf5a",
                 "shasum": ""
             },
             "require": {
+                "fig/http-message-util": "^1.1",
                 "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
                 "psr/container": "^1.0 || ^2.0",
+                "psr/http-factory": "^1.1",
                 "psr/http-server-middleware": "^1.0",
-                "sirix/container-resolver": "0.1.2"
+                "sirix/container-resolver": "^1.0"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8",
@@ -1708,7 +1710,7 @@
             ],
             "description": "InertiaJS server-side adapter for PSR-7 and PSR-15 applications",
             "support": {
-                "source": "https://github.com/sirix777/inertia-psr15/tree/2.0.0"
+                "source": "https://github.com/sirix777/inertia-psr15/tree/3.0.0"
             },
             "funding": [
                 {
@@ -1720,7 +1722,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-05T12:23:32+00:00"
+            "time": "2026-08-18T06:44:40+00:00"
         },
         {
             "name": "sirix/mezzio-radixrouter",

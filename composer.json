@@ -60,7 +60,7 @@
     "mezzio/mezzio-helpers": "^5.20",
     "mezzio/mezzio-router": "^3.20 || ^4.1",
     "mezzio/mezzio-twigrenderer": "^2.19",
-    "sirix/inertia-psr15": "^2.0",
+    "sirix/inertia-psr15": "^3.0",
     "sirix/mezzio-radixrouter": "^3.2.2",
     "sirix/sirix-config": "^3.0",
     "sirix/twig-vite-extension": "^1.0.1"
